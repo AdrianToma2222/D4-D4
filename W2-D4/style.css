@@ -1,0 +1,158 @@
+:root {
+    --forest-dark: #163a2a;
+    --forest-mid: #23533d;
+    --sage-soft: #e6f0ea;
+    --surface-bg: #f6f8f6;
+    --ink-main: #18221d;
+    --border-soft: rgba(22, 58, 42, 0.08);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--surface-bg);
+    color: var(--ink-main);
+}
+
+.brand-logo {
+    color: var(--forest-dark);
+    letter-spacing: -0.02em;
+}
+
+.navbar .nav-link {
+    color: var(--ink-main);
+    transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--forest-mid);
+}
+
+.hero-panel {
+    background: linear-gradient(125deg, rgba(22, 58, 42, 0.88), rgba(35, 83, 61, 0.78)),
+    url("assets/losangeles.jpg") center / cover no-repeat;
+    animation: fadeUp 0.55s ease-out both;
+}
+
+.hero-badge {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.hero-copy {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.hero-cta {
+    color: var(--forest-dark);
+}
+
+.hero-ghost {
+    opacity: 0.82;
+}
+
+.section-kicker {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    color: var(--forest-mid);
+    display: block;
+    margin-bottom: 0.15rem;
+}
+
+.travel-card {
+    background-color: #ffffff;
+    box-shadow: 0 0.25rem 1rem var(--border-soft);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.travel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(22, 58, 42, 0.12);
+}
+
+.card-img-top,
+.offer-img,
+.lastminute-img {
+    object-fit: cover;
+    transition: transform 0.35s ease;
+}
+
+.travel-card:hover .card-img-top,
+.travel-card:hover .lastminute-img {
+    transform: scale(1.03);
+}
+
+.card-img-top {
+    height: 175px;
+}
+
+.summer-img {
+    height: 135px;
+}
+
+.offer-img {
+    height: 350px;
+}
+
+.lastminute-img {
+    height: 155px;
+}
+
+.price-tag {
+    color: var(--forest-mid);
+}
+
+.daily-offer-box {
+    border: 1px solid var(--border-soft);
+    box-shadow: 0 0.3rem 1.1rem var(--border-soft);
+}
+
+.daily-badge {
+    background-color: var(--sage-soft);
+    color: var(--forest-dark);
+}
+
+.testimonial-card {
+    background-color: #ffffff;
+    box-shadow: 0 0.25rem 1rem var(--border-soft);
+}
+
+.avatar-ring {
+    border: 1px solid var(--sage-soft);
+    background-color: var(--surface-bg);
+}
+
+.footer-panel {
+    background-color: var(--forest-dark);
+}
+
+.footer-sub {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-cta {
+    color: var(--forest-dark);
+}
+
+.modal-submit {
+    background-color: var(--forest-dark);
+    color: #ffffff;
+}
+
+.modal-submit:hover {
+    background-color: var(--forest-mid);
+    color: #ffffff;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
